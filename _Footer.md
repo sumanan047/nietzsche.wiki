@@ -1,0 +1,1 @@
+&copy; 2025 The Short Epoch. All Rights Reserved.
