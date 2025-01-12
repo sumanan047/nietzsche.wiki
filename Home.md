@@ -12,6 +12,3 @@ Simplicity of the Finite Element is the key for academic and research. With a gr
 to see and tinker with nuts and bolts of Finite Difference gives the feel of what it takes to solve a mathematical problem using numerical methods. Only, nietzsche tries to make it slightly simpler using a pythonic language and abstraction.
 
 
-
-***
-&copy; 2025 The Short Epoch. All Rights Reserved
